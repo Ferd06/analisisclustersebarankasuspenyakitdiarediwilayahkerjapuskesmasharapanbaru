@@ -1,0 +1,9 @@
+[browser]
+gatherUsageStats = false   # tidak mengirim statistik penggunaan ke luar
+
+[server]
+maxUploadSize = 100        # MB; file REGIST PISP 2026 berukuran sekitar 12 MB
+
+[theme]
+base = "dark"
+primaryColor = "#F59E0B"

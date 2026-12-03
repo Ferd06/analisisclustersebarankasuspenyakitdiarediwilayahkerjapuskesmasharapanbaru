@@ -1,0 +1,23 @@
+[
+  "tests/test_dasar.py::test_alias_salah_ketik_terdaftar",
+  "tests/test_dasar.py::test_baris_dengan_lahir_teks_menjadi_valid_dan_tanpa_rt_tetap_diverifikasi",
+  "tests/test_dasar.py::test_clustering_ditolak_bila_data_tidak_memadai",
+  "tests/test_dasar.py::test_clustering_kategori_dan_silhouette",
+  "tests/test_dasar.py::test_data_silhouette_per_rt_untuk_diagram",
+  "tests/test_dasar.py::test_dbi_dihitung_hanya_bila_memenuhi_syarat",
+  "tests/test_dasar.py::test_evaluasi_per_k_memuat_silhouette_dan_dbi",
+  "tests/test_dasar.py::test_grafik_untuk_uji_wilcoxon",
+  "tests/test_dasar.py::test_log_dan_data_ganda",
+  "tests/test_dasar.py::test_perbandingan_dua_indeks_arah_penilaian",
+  "tests/test_dasar.py::test_rekap_72_rt_dan_total",
+  "tests/test_dasar.py::test_rt_nol_kasus_tidak_ikut_clustering",
+  "tests/test_dasar.py::test_shapiro_menolak_data_terlalu_sedikit_atau_konstan",
+  "tests/test_dasar.py::test_status_dan_pembersihan",
+  "tests/test_dasar.py::test_tahun_tidak_tercampur",
+  "tests/test_dasar.py::test_tanggal_teks_bulan_indonesia_terbaca",
+  "tests/test_dasar.py::test_umur_tidak_dipaksakan_dan_balita_di_bawah_5_tahun",
+  "tests/test_dasar.py::test_wilayah_luar_diambil_dari_alamat_lengkap",
+  "tests/test_tampilan.py::test_pembacaan_struktur_bertingkat",
+  "tests/test_tampilan.py::test_semua_tahap_tampil_tanpa_galat",
+  "tests/test_tampilan.py::test_tanpa_file_tidak_error"
+]
