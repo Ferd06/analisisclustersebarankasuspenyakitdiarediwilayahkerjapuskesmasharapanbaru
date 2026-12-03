@@ -3,7 +3,6 @@ folium
 streamlit-folium
 pandas
 numpy<2
-scikit-learn
 scipy
 openpyxl
 plotly
