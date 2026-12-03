@@ -1,0 +1,10 @@
+streamlit==1.39.0
+folium==1.0.0
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.7.0
+scikit-learn-extra==0.3.0
+scipy==1.15.3
+openpyxl==3.1.5
+plotly==6.3.0
+pytest==8.3.2
